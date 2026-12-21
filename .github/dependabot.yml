@@ -1,0 +1,20 @@
+version: 2
+updates:
+  - package-ecosystem: 'pub'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    ignore:
+      # A RevenueCat major can change the native SDKs and how they install (12.x is Swift
+      # Package Manager only on iOS). Move majors by hand, with a run on both platforms.
+      - dependency-name: 'purchases_*'
+        update-types: ['version-update:semver-major']
+    groups:
+      revenuecat:
+        patterns: ['purchases_*']
+      dev-dependencies:
+        dependency-type: 'development'
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
