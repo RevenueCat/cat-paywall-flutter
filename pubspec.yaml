@@ -13,8 +13,8 @@ dependencies:
 
   # Pinned exactly: a RevenueCat release moves the native SDKs underneath, and
   # 12.5.0 is the minimum the Checkpoints docs list for Flutter.
-  purchases_flutter: 12.5.0
-  purchases_ui_flutter: 12.5.0
+  purchases_flutter: 12.6.1
+  purchases_ui_flutter: 12.6.1
 
   cached_network_image: ^4.1.2
   flutter_riverpod: ^3.5.0
